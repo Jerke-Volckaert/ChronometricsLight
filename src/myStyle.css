@@ -1,0 +1,87 @@
+.root {
+    -fx-text-fill: white;
+    -fx-background-color: #121212;
+}
+
+.columnRight {
+    -fx-padding: 15px;
+}
+
+.columnLeft {
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+    -fx-alignment: top-right;
+}
+
+.columnLeft > HBox {
+    -fx-alignment: top-right;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 1em;
+}
+
+.title-label {
+    -fx-text-fill: white;
+    -fx-font-size: 3em;
+}
+
+.button{
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: white;
+}
+
+.button:hover, .button:focused {
+    -fx-background-color: #d1d1d1;
+    -fx-text-fill: #3c3c3c;
+}
+.combo-box .list-cell {
+    -fx-text-fill: white;
+}
+
+.combo-box .list-view .list-cell {
+    -fx-text-fill: black;
+}
+
+.combo-box {
+    -fx-background-color: #3c3c3c;
+}
+
+.combo-box:focused {
+    -fx-background-color: #d1d1d1;
+}
+
+.text-field {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: white;
+}
+
+.text-field:focused {
+    -fx-text-fill: #121212;
+    -fx-background-color: #d1d1d1;
+}
+
+.single-digit-field {
+    -fx-pref-width: 1.8em;
+    -fx-max-width: 1.8em;
+    -fx-pref-height: 1.75em;
+    -fx-min-height: 1.75em;
+    -fx-alignment: center;
+
+}
+
+.timeInputConstruct {
+    -fx-alignment: top-right;
+    -fx-spacing: 5px;
+}
+
+.chart {
+    -fx-legend-visible: false;
+    -fx-border-color: white;
+    -fx-alignment: bottom-center;
+}
+
+.chart-pie-label {
+    -fx-fill: white;
+}
